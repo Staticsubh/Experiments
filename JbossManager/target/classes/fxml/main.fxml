@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.jboss.manager.controller.MainController" spacing="10">
+    <HBox spacing="10">
+        <TextField fx:id="queryField" promptText="Enter your query..." HBox.hgrow="ALWAYS"/>
+        <Button text="Ask AthenaGPT" onAction="#handleQuery"/>
+    </HBox>
+    
+    <SplitPane dividerPositions="0.3">
+        <VBox>
+            <Label text="JBoss Configuration"/>
+            <TextArea fx:id="configurationPanel" editable="false" prefHeight="200"/>
+            
+            <HBox spacing="10">
+                <Button text="Restart JBoss" onAction="#handleJBossRestart"/>
+                <Button text="Toggle Debug" onAction="#handleDebugToggle"/>
+            </HBox>
+        </VBox>
+        
+        <VBox>
+            <Label text="Log Viewer"/>
+            <TextArea fx:id="logViewer" editable="false" prefHeight="400"/>
+        </VBox>
+    </SplitPane>
+    
+    <HBox spacing="10">
+        <Label text="Proxy Settings:"/>
+        <TextField fx:id="proxyHost" promptText="Proxy Host"/>
+        <TextField fx:id="proxyPort" promptText="Proxy Port"/>
+        <Button text="Apply Proxy" onAction="#handleProxySettings"/>
+    </HBox>
+    
+    <Button text="Exit" onAction="#handleExit"/>
+</VBox>

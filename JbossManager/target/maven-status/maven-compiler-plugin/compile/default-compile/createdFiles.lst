@@ -1,0 +1,6 @@
+com/jboss/manager/config/CorsConfig.class
+com/jboss/manager/service/LogAnalyzerService.class
+com/jboss/manager/service/AthenaGPTService.class
+com/jboss/manager/controller/ApiRestController.class
+com/jboss/manager/ApiApplication.class
+com/jboss/manager/service/JBossManagerService.class
